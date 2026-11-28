@@ -46,8 +46,12 @@ A hardened multi-arch **FileZilla** browser-accessible Web Desktop container bui
 | FileZilla | `3.68.1` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
+| Uncompressed size (per arch) | `amd64: 249.7 MB, arm64: 707.6 MB` |
+| Last verified build (UTC) | `2026-11-28` |
+| Published multi-arch digest | `dgcosenza/filezilla@sha256:c6eb10121145b0da2527940241c0067b43865c8ffee01dad488f738c25636c8f` |
+| GHCR mirror | `ghcr.io/dgcosenza/filezilla@sha256:c6eb10121145b0da2527940241c0067b43865c8ffee01dad488f738c25636c8f` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (47 upstream-unfixed) |
 <!-- versions:end -->
 
 ## Supported Tags
