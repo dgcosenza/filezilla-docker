@@ -1,0 +1,29 @@
+services:
+  filezilla:
+    image: dgcosenza/filezilla:latest
+    container_name: filezilla
+    restart: unless-stopped
+    shm_size: "1gb"
+    security_opt:
+      - no-new-privileges:true
+    ports:
+      - "127.0.0.1:3000:3000"
+      - "127.0.0.1:3001:3001"
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: "Etc/UTC"
+      TITLE: "FileZilla"
+      CUSTOM_USER: "admin"
+      PASSWORD_FILE: "/run/secrets/filezilla_password"
+    secrets:
+      - filezilla_password
+    volumes:
+      - filezilla_config:/config
+      - filezilla_storage:/storage
+secrets:
+  filezilla_password:
+    file: ./secrets/filezilla_password.txt
+volumes:
+  filezilla_config:
+  filezilla_storage:
