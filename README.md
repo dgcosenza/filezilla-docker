@@ -48,9 +48,9 @@ A hardened multi-arch **FileZilla** browser-accessible Web Desktop container bui
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 249.7 MB, arm64: 707.6 MB` |
-| Last verified build (UTC) | `2026-11-28` |
-| Published multi-arch digest | `dgcosenza/filezilla@sha256:46a0b4e2775fae767b4959aacf792d825e826a7f8f5e23991a3bf68fc4b4854b` |
-| GHCR mirror | `ghcr.io/dgcosenza/filezilla@sha256:46a0b4e2775fae767b4959aacf792d825e826a7f8f5e23991a3bf68fc4b4854b` |
+| Last verified build (UTC) | `2026-11-29` |
+| Published multi-arch digest | `dgcosenza/filezilla@sha256:750fde2ae83fa796ce2f7d0b111976229050b734e99a19b186dc46777633512e` |
+| GHCR mirror | `ghcr.io/dgcosenza/filezilla@sha256:750fde2ae83fa796ce2f7d0b111976229050b734e99a19b186dc46777633512e` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (47 upstream-unfixed) |
 <!-- versions:end -->
