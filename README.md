@@ -23,7 +23,7 @@
 [![Last Commit](https://img.shields.io/github/last-commit/dgcosenza/filezilla-docker?logo=github)](https://github.com/dgcosenza/filezilla-docker/commits/main)
 [![Docker Pulls](https://img.shields.io/docker/pulls/dgcosenza/filezilla?logo=docker&logoColor=white)](https://hub.docker.com/r/dgcosenza/filezilla)
 [![Docker Image Size](https://img.shields.io/docker/image-size/dgcosenza/filezilla/latest?logo=docker&logoColor=white)](https://hub.docker.com/r/dgcosenza/filezilla)
-[![Registries: Docker Hub + GHCR](https://img.shields.io/badge/registries-Docker%20Hub%20%2B%20GHCR-2496ED?logo=docker&logoColor=white)](https://github.com/dgcosenza/filezilla-docker/pkgs/container/filezilla)
+[![Registries: Docker Hub + GHCR + GitLab](https://img.shields.io/badge/registries-Docker%20Hub%20%2B%20GHCR%20%2B%20GitLab-2496ED?logo=docker&logoColor=white)](https://github.com/dgcosenza/filezilla-docker/pkgs/container/filezilla)
 [![Packaging License: MIT](https://img.shields.io/badge/packaging-MIT-blue?logo=opensourceinitiative&logoColor=white)](https://github.com/dgcosenza/filezilla-docker/blob/main/LICENSE)
 [![Upstream License](https://img.shields.io/badge/upstream-GPL--2.0--or--later-green?logo=opensourceinitiative&logoColor=white)](https://filezilla-project.org/)
 [![GitHub Issues](https://img.shields.io/github/issues/dgcosenza/filezilla-docker?logo=github)](https://github.com/dgcosenza/filezilla-docker/issues)
@@ -33,6 +33,7 @@ A hardened multi-arch **FileZilla** browser-accessible Web Desktop container bui
 
 - **Docker Hub:** [`dgcosenza/filezilla`](https://hub.docker.com/r/dgcosenza/filezilla)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/filezilla`](https://github.com/dgcosenza/filezilla-docker/pkgs/container/filezilla) (identical signed multi-arch digest)
+- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/filezilla`](https://gitlab.com/dgcosenza/containers/container_registry) (identical signed digest)
 - **Source Repository:** [`dgcosenza/filezilla-docker`](https://github.com/dgcosenza/filezilla-docker)
 
 ## Overview
@@ -51,6 +52,7 @@ A hardened multi-arch **FileZilla** browser-accessible Web Desktop container bui
 | Last verified build (UTC) | `2026-11-29` |
 | Published multi-arch digest | `dgcosenza/filezilla@sha256:9038cf66499af6786168fa75076c6f2c58dd056f4d5c6ec30d018c1c751a0677` |
 | GHCR mirror | `ghcr.io/dgcosenza/filezilla@sha256:9038cf66499af6786168fa75076c6f2c58dd056f4d5c6ec30d018c1c751a0677` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/filezilla@sha256:9038cf66499af6786168fa75076c6f2c58dd056f4d5c6ec30d018c1c751a0677` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (47 upstream-unfixed) |
 <!-- versions:end -->
@@ -175,7 +177,7 @@ docker buildx build --platform linux/amd64 --load -t dgcosenza/filezilla:local .
 
 ## Update Policy
 
-[`.github/workflows/daily.yml`](https://github.com/dgcosenza/filezilla-docker/blob/main/.github/workflows/daily.yml) runs daily at **05:53 UTC** with `--no-cache`: refreshes the `debian:13.8-slim` digest and OS security patches, runs smoke + Dive + Trivy + Grype gates on `amd64` and `arm64`, publishes identical Cosign-signed SLSA L3 digests to Docker Hub and GHCR (plus optional Quay.io, GitLab, Codeberg, and Amazon ECR Public mirrors when configured), creates a signed GitHub Release, syncs docs & Docker Hub overview, and manages a single `ci-failure` issue.
+[`.github/workflows/daily.yml`](https://github.com/dgcosenza/filezilla-docker/blob/main/.github/workflows/daily.yml) runs daily at **05:53 UTC** with `--no-cache`: refreshes the `debian:13.8-slim` digest and OS security patches, runs smoke + Dive + Trivy + Grype gates on `amd64` and `arm64`, publishes identical Cosign-signed SLSA L3 digests to Docker Hub, GHCR, and GitLab Container Registry, creates a signed GitHub Release, syncs docs & Docker Hub overview, and manages a single `ci-failure` issue.
 
 ## Design Decisions
 
