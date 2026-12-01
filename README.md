@@ -33,7 +33,7 @@ A hardened multi-arch **FileZilla** browser-accessible Web Desktop container bui
 
 - **Docker Hub:** [`dgcosenza/filezilla`](https://hub.docker.com/r/dgcosenza/filezilla)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/filezilla`](https://github.com/dgcosenza/filezilla-docker/pkgs/container/filezilla) (identical signed multi-arch digest)
-- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/filezilla`](https://gitlab.com/dgcosenza/containers/container_registry) (identical signed digest)
+- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/filezilla`](https://gitlab.com/dgcosenza/containers/container_registry/13089870) (identical signed digest)
 - **Source Repository:** [`dgcosenza/filezilla-docker`](https://github.com/dgcosenza/filezilla-docker)
 
 ## Overview
@@ -58,6 +58,8 @@ A hardened multi-arch **FileZilla** browser-accessible Web Desktop container bui
 <!-- versions:end -->
 
 ## Supported Tags
+
+Identical signed multi-arch digests are published to **Docker Hub** (`dgcosenza/filezilla`), **GHCR** (`ghcr.io/dgcosenza/filezilla`), and **GitLab Container Registry** (`registry.gitlab.com/dgcosenza/containers/filezilla`).
 
 | Tag | Policy | Description |
 | --- | --- | --- |
@@ -158,6 +160,8 @@ cosign verify \
   --certificate-identity-regexp="^https://github\.com/dgcosenza/filezilla-docker/\.github/workflows/daily\.yml@refs/heads/main$" \
   --certificate-oidc-issuer="https://token.actions.githubusercontent.com" \
   ghcr.io/dgcosenza/filezilla:latest
+
+# Identical signed digests are also verifiable on Docker Hub (dgcosenza/filezilla:latest) and GitLab (registry.gitlab.com/dgcosenza/containers/filezilla:latest)
 
 gh attestation verify oci://ghcr.io/dgcosenza/filezilla:latest --owner dgcosenza
 ```
