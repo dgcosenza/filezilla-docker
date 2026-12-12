@@ -5,6 +5,17 @@ Maintainer: **Daniel G. Cosenza from FNX Labs**.
 
 <!-- changelog:auto -->
 
+## [3.68.1] — 2026-12-12
+
+### Automated Daily Build
+- Verified components: FileZilla `3.68.1`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: no new upstream release since previous build; refreshed base OS and dependencies.
+- CVEs resolved since previous scan: `CVE-2026-115791`.
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/filezilla@sha256:90b0a7b36e7bcbde0729ebc81dbf327c785290b41e575746201215b981a1c2a7` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.68.1] — 2026-12-11
 
 ### Automated Daily Build
