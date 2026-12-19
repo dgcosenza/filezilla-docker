@@ -5,6 +5,18 @@ Maintainer: **Daniel G. Cosenza from FNX Labs**.
 
 <!-- changelog:auto -->
 
+## [3.68.1] — 2026-12-19
+
+### Automated Daily Build
+- Verified components: FileZilla `3.68.1`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Refreshed debian:trixie-slim base image digest.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (50 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/filezilla@sha256:9c7f87589ccfd4b30348912dd419eaf077bd2cea926f4a4f425bbcc3f1cda42e` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [3.68.1] — 2026-12-18
 
 ### Automated Daily Build
