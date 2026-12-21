@@ -52,14 +52,11 @@ A hardened multi-arch **FileZilla** browser-accessible Web Desktop container bui
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 249.2 MB, arm64: 702.7 MB` |
 | Last verified build (UTC) | `2026-12-21` |
-| Published multi-arch digest | `dgcosenza/filezilla@sha256:3a76295692029e9af5b0223efd09680db06516757183e5b076348e96274c99e4` |
-| GHCR mirror | `ghcr.io/dgcosenza/filezilla@sha256:3a76295692029e9af5b0223efd09680db06516757183e5b076348e96274c99e4` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/filezilla@sha256:3a76295692029e9af5b0223efd09680db06516757183e5b076348e96274c99e4` |
+| Published multi-arch digest | `dgcosenza/filezilla@sha256:7f9d9b8745bb1cd4b6a6983b77f82a90153368081e4785bec2226c12110d2eec` |
+| GHCR mirror | `ghcr.io/dgcosenza/filezilla@sha256:7f9d9b8745bb1cd4b6a6983b77f82a90153368081e4785bec2226c12110d2eec` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/filezilla@sha256:7f9d9b8745bb1cd4b6a6983b77f82a90153368081e4785bec2226c12110d2eec` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (50 upstream-unfixed) |
-
-**Recent upstream changes:**
-- Refreshed debian:trixie-slim base image digest.
 <!-- versions:end -->
 
 ## Supported Tags
