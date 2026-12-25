@@ -51,10 +51,10 @@ A hardened multi-arch **FileZilla** browser-accessible Web Desktop container bui
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 249.2 MB, arm64: 702.7 MB` |
-| Last verified build (UTC) | `2026-12-24` |
-| Published multi-arch digest | `dgcosenza/filezilla@sha256:8e2d7d36321d938a042735b23527a6e266762fcbb60aefd3f1912c9c6b9a53b6` |
-| GHCR mirror | `ghcr.io/dgcosenza/filezilla@sha256:8e2d7d36321d938a042735b23527a6e266762fcbb60aefd3f1912c9c6b9a53b6` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/filezilla@sha256:8e2d7d36321d938a042735b23527a6e266762fcbb60aefd3f1912c9c6b9a53b6` |
+| Last verified build (UTC) | `2026-12-25` |
+| Published multi-arch digest | `dgcosenza/filezilla@sha256:3c0a1106c59600f8bdff3edeaecc4697eb4c6417c1bb73cc6a3e9150a6f6eb99` |
+| GHCR mirror | `ghcr.io/dgcosenza/filezilla@sha256:3c0a1106c59600f8bdff3edeaecc4697eb4c6417c1bb73cc6a3e9150a6f6eb99` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/filezilla@sha256:3c0a1106c59600f8bdff3edeaecc4697eb4c6417c1bb73cc6a3e9150a6f6eb99` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (53 upstream-unfixed) |
 <!-- versions:end -->
