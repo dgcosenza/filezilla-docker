@@ -1,4 +1,4 @@
-# FileZilla — Hardened Debian 13 (trixie-slim) Container Image
+# FileZilla - Hardened Debian 13 (trixie-slim) Container Image
 
 [![Daily CI](https://github.com/dgcosenza/filezilla-docker/actions/workflows/daily.yml/badge.svg)](https://github.com/dgcosenza/filezilla-docker/actions/workflows/daily.yml)
 [![OpenSSF Scorecard Workflow](https://github.com/dgcosenza/filezilla-docker/actions/workflows/scorecard.yml/badge.svg)](https://github.com/dgcosenza/filezilla-docker/actions/workflows/scorecard.yml)
@@ -30,6 +30,8 @@
 [![GitHub Issues](https://img.shields.io/github/issues/dgcosenza/filezilla-docker?logo=github)](https://github.com/dgcosenza/filezilla-docker/issues)
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
+
+> **What it is for (Cloud, Docs & Files):** Graphical FileZilla FTP, FTPS, and SFTP file transfer client running in a container and accessible from any web browser over noVNC.
 
 A hardened multi-arch **FileZilla** browser-accessible Web Desktop container built on **Debian 13 (`trixie-slim`)** with TigerVNC, Openbox, SHA-256-verified static noVNC `1.7.0`, and NGINX HTTP/HTTPS reverse proxy. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
@@ -72,8 +74,7 @@ Identical signed multi-arch digests are published to **Docker Hub** (`dgcosenza/
 
 Pin production deployments by immutable digest: `dgcosenza/filezilla@sha256:<digest>` or `ghcr.io/dgcosenza/filezilla@sha256:<digest>`.
 
-
-**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays - see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 ## Supported Architectures
 
 | Architecture | Status | Verification |
@@ -194,7 +195,7 @@ docker buildx build --platform linux/amd64 --load -t dgcosenza/filezilla:local .
 
 ## License
 
-Packaging, scripts, workflows, and documentation (`packaging: MIT`, `upstream: GPL-2.0-or-later`) are licensed under the [MIT License](https://github.com/dgcosenza/filezilla-docker/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**. Third-party upstream notices: [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/filezilla-docker/blob/main/THIRD-PARTY-NOTICES.md).
+Packaging, scripts, workflows, and documentation (`packaging: MIT`, `upstream: GPL-2.0-or-later`) are licensed under the [MIT License](https://github.com/dgcosenza/filezilla-docker/blob/main/LICENSE) - copyright **Daniel G. Cosenza from FNX Labs**. Third-party upstream notices: [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/filezilla-docker/blob/main/THIRD-PARTY-NOTICES.md).
 
 ## Credits
 
